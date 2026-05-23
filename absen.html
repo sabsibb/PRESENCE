@@ -354,7 +354,7 @@
             liveIndicator.innerHTML = '<div class="dot"></div> LIVE PREVIEW'; canvasImg.src = ""; 
         });
 
-        // --- EDIT DISINI: Logika submit ke Firebase & Sheet Dosen ---
+        // Logika submit ke Firebase & Sheet Dosen ---
         const URL_SHEET_DOSEN = 'https://script.google.com/macros/s/AKfycbxO-h64mOeSabrIpMEQ_eqH24nzRDHAbW2KtVVhC8lVTEE_5WmTy0n1ugtRJIbrFuyX/exec';
 
         document.getElementById('btn-submit').addEventListener('click', async () => {
@@ -395,8 +395,6 @@
             btnSubmit.innerHTML = `<span class="material-symbols-outlined">check_circle</span> Tandai Hadir`;
             btnSubmit.disabled = false;
         });
-        // ----------------------------------------------
-
         function updateTime() {
             const now = new Date();
             const hours = String(now.getHours()).padStart(2, '0');
